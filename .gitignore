@@ -1,3 +1,7 @@
 sublist_goodsubs.txt
 intersubject_correlation/test.sbatch
 intersubject_correlation/array-test.sbatch
+logs/
+region_isc/
+intersubject_correlation/subject_assignment_pairwise_Con-DMN_dbscan.csv
+intersubject_correlation/figs/
